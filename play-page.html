@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MovieHub</title>
     <link rel="stylesheet" href="src/style.css" />
-    <link rel="shortcut icon" href="./public/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="./public/img/favicon-32x32.png" type="image/x-icon" />
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
       rel="stylesheet"
@@ -14,7 +14,7 @@
   <body>
     <header>
       <div class="nav container">
-        <a href="login.html" class="logo"> Movie <span>Hub</span> </a>
+        <a href="login.html" class="logo"> Net <span>mirror.tv</span> </a>
 
         <div class="search-box">
           <input
@@ -68,7 +68,7 @@
     <div class="play-container container">
       <!--play image-->
       <img
-        src="/public/play-page/play-background.jpg"
+        src="./public/play-page/play-background.jpg"
         alt=""
         class="play-img"
       />
@@ -90,22 +90,29 @@
             <span>4K</span>
         </div>
         <!--trailer button-->
-           <a href="#" class="watch-btn">
+           <a
+             href="#"
+             class="watch-btn"
+             data-video-src="./public/play-page/Jumanji.mp4"
+             aria-label="Watch the trailer"
+           >
           <i class="bx ri-arrow-right-s-fill"></i>
           <span>Watch the trailer</span>
         </a>
       </div>
       <!--play btn-->
-      <i class="bx ri-arrow-right-s-fill play-movie"></i>
+      <i
+        class="bx ri-arrow-right-s-fill play-movie"
+        data-video-src="./public/play-page/Jumanji_Welcome_to_the_Jungle_2017_BluRay_Dual_Audio_Hindi_+_English.mkv"
+        aria-label="Play movie"
+      ></i>
       <!--video container-->
       <div class="video-container">
         <!--video box-->
       <div class="video-box">
-         <video id="myvideo" src="./public/play-page/Jumanji.mp4" controls autoplay loop></video>
+         <video id="myvideo" controls></video>
         <!--video close icon-->
-        <a href="index.html#movies">
           <i class="ri-close-line close-video"></i>
-        </a>
       </div>
       </div>
       </div>
@@ -114,6 +121,8 @@
       <p>&#169; CarpoolVenom All Eight Reserved</p>
     </div>
     
+    <!-----------link swiper files------------->
+    <script src="js/swiper-bundle.min.js"></script>
     
     <script src="script.js"></script>
   </body>
